@@ -1,0 +1,41 @@
+1. Which factors appear to influence subscription renewal the most?
+
+   While all the factors contribute to the final predictions, Monthly Spend,
+   Watch Hours Per Week, Subscription Type (VIP) and Age influence renewal
+   the most.
+
+
+2. Why is subscription renewal a classification problem?
+
+   Subscription renewal is a classification problem because the target variable
+   (SubscriptionRenewed) is categorical. The model must predict whether a user
+   will renew their subscription (Yes) or not (No), which are distinct
+   categories.
+
+
+3. Why is monthly spending a regression problem?
+
+   Monthly spending is a regression problem because the target variable
+   (MonthlySpend) is continuous. The model must predict a specific numerical
+   value (the amount of money a user will spend), which can fall anywhere
+   within a range.
+
+
+4. Which algorithm performed better for renewal prediction?
+
+   KNN algorithm with 63.33% accuracy performed better than the Decision Tree
+   algorithm with 56% accuracy for renewal prediction.
+
+
+5. How could the platform use these predictions to improve customer retention?
+
+   The platform could use these predictions to improve customer retention by
+   identifying users who are likely to churn (not renew their subscriptions)
+   and then proactively engaging them with targeted retention strategies. For
+   example, if the model predicts that a user is at high risk of churning, the
+   platform could offer them personalized incentives such as discounts,
+   exclusive content, or loyalty rewards to encourage them to renew their
+   subscription. Additionally, understanding the factors that influence churn
+   (such as low watch hours or dissatisfaction with a particular genre) can
+   help the platform improve its services and address the root causes of
+   customer attrition.
